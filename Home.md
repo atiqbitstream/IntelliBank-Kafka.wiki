@@ -348,6 +348,9 @@ A **broker** is like a **server** that stores the messages in the topic. It make
 
 ## 2. What is a Partition in Kafka?
 
+![1](https://github.com/user-attachments/assets/bd4e121f-9cec-4d5a-8c9b-9d30656d114c)
+
+
 ### **Scenario: Banking System**
 
 Imagine a **banking system** that handles customer transactions. This system needs to process lots of transactions and keep track of each customer's account activities in real-time. Let's say we have the following services:
@@ -362,6 +365,9 @@ In this system, we use **Kafka** to send messages between these services, and we
 
 ### **What is a Kafka Topic in this Case?**
 
+
+![2](https://github.com/user-attachments/assets/5039bcbc-752f-4204-8775-b7bc1ec2811e)
+
 Let's say we create a **Kafka Topic** called **`transactions`**.
 
 -   This **topic** will hold all the messages (events) related to customer transactions, like:
@@ -373,6 +379,9 @@ Let's say we create a **Kafka Topic** called **`transactions`**.
 ----------
 
 ### **What is a Kafka Partition in this Case?**
+
+
+![3](https://github.com/user-attachments/assets/01a60c3f-843b-4df0-8558-871e57f58bb6)
 
 Now, let's divide the **`transactions`** topic into multiple **partitions**. Imagine we have 3 partitions, like having 3 **mail slots** in the mailbox.
 
@@ -447,6 +456,7 @@ In our **banking system**:
 ## 3. what is replica leader and followers?
 
 
+![4](https://github.com/user-attachments/assets/63c073c0-5d7f-43ed-a8d3-66e65314dc6b)
 
 
 In this banking system, we have multiple services like:
@@ -493,6 +503,9 @@ Kafka replicates each partition for high availability. Here’s how **replica le
 ----------
 
 ### **How Kafka Handles Failures with Replica Leader and Replica Follower**
+
+
+![5](https://github.com/user-attachments/assets/110330c5-2fd0-4dd7-820b-3b75dd7ce207)
 
 #### Scenario 1: **Normal Operation**
 
